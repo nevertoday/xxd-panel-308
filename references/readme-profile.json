@@ -1,0 +1,84 @@
+{
+  "skill_description": "XXD Panel 308｜Paper-Cut Badge: keeps the photo and cuts its subject into one small folk badge, like a private mark kept from a place — a bold simple outline, rounded or slightly clumsy irregular shapes, a few overlapping colour blocks and positive-negative cuts, parts allowed to be missing, exaggerated or turned into symbols. Paper-cut, screenprint, stencil, risograph and wax-crayon textures with paper fibre, rough edges, uneven ink and slight misregistration; strictly one main colour, one support colour and one accent from the photo; the badge sits small, centred, offset or slightly rotated in clean whitespace, with a few words like a museum-label note. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-308 or asks for a paper-cut folk badge, stencil-print emblem or cultural souvenir mark from a photo.",
+  "short_description": "纸剪徽章：把照片主体剪成一枚一主一辅一点色、边缘粗糙、可轻微旋转的文化徽章",
+  "zh-CN": {
+    "name": "纸剪徽章",
+    "tagline": "保留原照片，把主体剪成一枚像从某个地方带回来的纸质文化徽章。",
+    "look": "照片保持原样，设计部分把主体变成一枚像剪刀剪、丝网印出来的徽章：外轮廓大胆简洁，形状圆润或有点笨拙，少量色块叠在一起，用正负形分出结构，部分可以缺掉、夸张或换成象征。颜色严格只有一个主色、一个辅助色、一个点睛色，常见柔和蓝、植物绿、暖黄、珊瑚红、米白、赭石。边缘粗糙，有纸纤维、蜡笔颗粒、油墨不匀和轻微错版。徽章很小，可以居中、偏移或稍稍转个角度；旁边一两行细小的字，像博物馆展签上的注释。",
+    "traits": ["纸剪徽章", "套色误差", "一主一辅一点", "文化印记", "干净留白"],
+    "good": [
+      "代表一个地方的建筑或物件：钟楼、渔船、老灯塔、寺庙屋顶",
+      "旅行中拍到的标志性动植物：鸽子、骆驼、仙人掌、银杏",
+      "想做成纪念品、旅行手账贴纸或文化品牌标识的照片"
+    ],
+    "poor": [
+      "没有明确主体的照片：一片纹理、一面墙、模糊的夜景",
+      "需要完整描绘人物或交代复杂情节的照片",
+      "想要光滑矢量、AI 卡通、3D 或多彩装饰效果的需求"
+    ]
+  },
+  "en": {
+    "name": "Paper-Cut Badge",
+    "tagline": "Keeps your photo and cuts the subject into one paper badge that feels brought home from a particular place.",
+    "look": "The photo stays as it is. The design turns the subject into a badge that looks cut with scissors and screenprinted: a bold, simple outline, rounded or slightly clumsy shapes, a few overlapping colour blocks and positive-negative cuts for structure, with parts allowed to go missing, grow or become symbols. The palette is strictly one main colour, one support colour and one accent, often soft blue, plant green, warm yellow, coral, off-white or ochre. Edges are rough, with paper fibre, crayon grain, uneven ink and slight misregistration. The badge is small and may be centred, offset or slightly rotated, with one or two lines of tiny text like the note on a museum label.",
+    "traits": ["Paper-cut badge", "Misregistered colour", "One main, one support, one accent", "Cultural mark", "Clean whitespace"],
+    "good": [
+      "Buildings or objects that stand for a place: a clock tower, a fishing boat, an old lighthouse, a temple roof",
+      "Signature animals or plants from a trip: a pigeon, a camel, a cactus, a ginkgo",
+      "Photos you want as a souvenir, a travel-journal sticker or a cultural brand mark"
+    ],
+    "poor": [
+      "Photos without a clear subject: a texture, a wall, a blurry night scene",
+      "Photos that need a full figure or a complicated story",
+      "Wanting glossy vector, AI cartoon, 3D or many-coloured decoration"
+    ]
+  },
+  "ja": {
+    "name": "切り紙バッジ",
+    "tagline": "写真はそのままに、主役をどこかの土地から持ち帰ったような紙の文化バッジに切り出します。",
+    "look": "写真はそのまま残し、デザイン側は主役をはさみで切り、シルクスクリーンで刷ったようなバッジにします。外形は大胆でシンプル、形は丸みがあるか少し不器用で、少しの色面を重ね、図と地の切り抜きで構造を見せます。一部が欠けたり、誇張されたり、記号に置き換わったりしてもかまいません。色は厳密にメイン一色、サブ一色、差し色一色で、柔らかな青、植物の緑、暖かい黄、コーラル、生成り、黄土などがよく使われます。縁は粗く、紙の繊維、クレヨンの粒子、インクのむら、わずかな版ずれがあります。バッジは小さく、中央でも端でも、少し傾けてもよく、横に博物館の解説札のような小さな文字が一、二行添えられます。",
+    "traits": ["切り紙バッジ", "版ずれの色", "メイン・サブ・差し色", "文化の印", "すっきりした余白"],
+    "good": [
+      "その土地を象徴する建物や物：時計台、漁船、古い灯台、寺の屋根",
+      "旅先で出会った象徴的な動植物：鳩、ラクダ、サボテン、イチョウ",
+      "お土産、旅の手帳のステッカー、文化ブランドのマークにしたい写真"
+    ],
+    "poor": [
+      "はっきりした主役がない写真：一面の質感、壁、ぼやけた夜景",
+      "人物を全身描写したり、込み入った筋を伝えたりする必要がある写真",
+      "なめらかなベクター、AI っぽいキャラクター、3D、多色の装飾を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "종이 컷 배지",
+    "tagline": "원래 사진은 그대로 두고, 주인공을 어느 곳에서 가져온 듯한 종이 문화 배지로 오려 냅니다.",
+    "look": "사진은 그대로 두고, 디자인 쪽은 주인공을 가위로 오리고 실크스크린으로 찍은 듯한 배지로 만듭니다. 외곽선은 대담하고 단순하며, 모양은 둥글거나 조금 서툴고, 색면 몇 개를 겹쳐 양형과 음형으로 구조를 드러냅니다. 일부는 빠지거나 과장되거나 상징으로 바뀌어도 됩니다. 색은 엄격하게 주색 하나, 보조색 하나, 포인트 하나이며 부드러운 파랑, 식물 초록, 따뜻한 노랑, 코랄, 미색, 황토가 자주 쓰입니다. 가장자리는 거칠고 종이 섬유, 크레용 입자, 고르지 않은 잉크, 살짝 어긋난 판이 보입니다. 배지는 작게 가운데나 한쪽에 두거나 살짝 기울이며, 옆에 박물관 설명표 같은 작은 글자 한두 줄이 붙습니다.",
+    "traits": ["종이 컷 배지", "어긋난 색판", "주색·보조색·포인트", "문화의 흔적", "깔끔한 여백"],
+    "good": [
+      "한 장소를 대표하는 건물이나 물건: 시계탑, 고깃배, 오래된 등대, 사찰 지붕",
+      "여행에서 만난 상징적인 동식물: 비둘기, 낙타, 선인장, 은행나무",
+      "기념품, 여행 다이어리 스티커, 문화 브랜드 마크로 쓰고 싶은 사진"
+    ],
+    "poor": [
+      "뚜렷한 주인공이 없는 사진: 질감 한 면, 벽, 흐릿한 야경",
+      "인물을 전부 그리거나 복잡한 줄거리를 전해야 하는 사진",
+      "매끈한 벡터, AI 캐릭터, 3D, 여러 색의 장식을 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "شارة الورق المقصوص",
+    "tagline": "يحتفظ بصورتك ويقصّ عنصرها في شارة ورقية ثقافية كأنها تذكار من مكان بعينه.",
+    "look": "تبقى الصورة كما هي، ويحوّل التصميم العنصر إلى شارة تبدو مقصوصة بالمقص ومطبوعة بالشاشة الحريرية: خط خارجي جريء وبسيط، وأشكال مستديرة أو خرقاء قليلاً، وبضع مساحات لونية متراكبة وقصّات بين الشكل والفراغ تُظهر البنية، ويجوز أن تغيب أجزاء أو تُضخَّم أو تتحول إلى رموز. الألوان محصورة بدقة في لون رئيسي ولون مساند ولمسة بارزة، وغالباً الأزرق الناعم والأخضر النباتي والأصفر الدافئ والمرجاني والأبيض المائل للصفرة والمغرة. الحواف خشنة، فيها ألياف الورق وحبيبات الشمع والحبر غير المتساوي وانزياح طفيف. الشارة صغيرة، في الوسط أو جانباً أو مائلة قليلاً، وبجانبها سطر أو سطران بخط دقيق كملاحظة على بطاقة متحف.",
+    "traits": ["شارة ورق مقصوص", "ألوان منزاحة", "رئيسي ومساند ولمسة", "أثر ثقافي", "فراغ نظيف"],
+    "good": [
+      "مبانٍ أو أشياء ترمز إلى مكان: برج ساعة، قارب صيد، منارة قديمة، سقف معبد",
+      "حيوانات أو نباتات مميزة من رحلة: حمامة، جمل، صبّار، شجرة جنكة",
+      "صور تريدها تذكاراً أو ملصقاً لدفتر الرحلات أو علامةً لمشروع ثقافي"
+    ],
+    "poor": [
+      "صور بلا عنصر واضح: ملمس ممتد، جدار، مشهد ليلي ضبابي",
+      "صور تحتاج إلى رسم كامل لشخص أو حكاية معقدة",
+      "الرغبة في رسم متجهي لامع أو كرتون مولَّد أو مجسّمات أو زخرفة كثيرة الألوان"
+    ]
+  }
+}

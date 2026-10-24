@@ -1,6 +1,6 @@
 ---
 name: xxd-panel-308
-description: "Create XXD Panel 308 raster artwork: a faithful photograph paired with one small cut-paper cultural badge, three-color print, stencil edge and a clean quiet field. Accepts one image or a directory batch and supports top-bottom, left-right, design-only and four-device wallpaper outputs; multiple ratios or exact sizes; prompt-generated, user-exact or text-free typography. Use whenever the user invokes xxd-panel-308 or asks for this 纸剪徽章 style."
+description: "XXD Panel 308｜Paper-Cut Badge: keeps the photo and cuts its subject into one small folk badge, like a private mark kept from a place — a bold simple outline, rounded or slightly clumsy irregular shapes, a few overlapping colour blocks and positive-negative cuts, parts allowed to be missing, exaggerated or turned into symbols. Paper-cut, screenprint, stencil, risograph and wax-crayon textures with paper fibre, rough edges, uneven ink and slight misregistration; strictly one main colour, one support colour and one accent from the photo; the badge sits small, centred, offset or slightly rotated in clean whitespace, with a few words like a museum-label note. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-308 or asks for a paper-cut folk badge, stencil-print emblem or cultural souvenir mark from a photo."
 ---
 
 # XXD Panel 308
