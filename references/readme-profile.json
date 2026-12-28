@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 308｜Paper-Cut Badge: keeps the photo and cuts its subject into one small folk badge, like a private mark kept from a place — a bold simple outline, rounded or slightly clumsy irregular shapes, a few overlapping colour blocks and positive-negative cuts, parts allowed to be missing, exaggerated or turned into symbols. Paper-cut, screenprint, stencil, risograph and wax-crayon textures with paper fibre, rough edges, uneven ink and slight misregistration; strictly one main colour, one support colour and one accent from the photo; the badge sits small, centred, offset or slightly rotated in clean whitespace, with a few words like a museum-label note. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-308 or asks for a paper-cut folk badge, stencil-print emblem or cultural souvenir mark from a photo.",
-  "short_description": "纸剪徽章：把照片主体剪成一枚一主一辅一点色、边缘粗糙、可轻微旋转的文化徽章",
+  "short_description": "稚拙色块画·丝网套印·民艺窗花：把照片主体剪成一枚一主一辅一点色、边缘粗糙、可轻微旋转的文化徽章",
   "zh-CN": {
-    "name": "纸剪徽章",
+    "name": "稚拙色块画·丝网套印·民艺窗花",
+    "old_name": "纸剪徽章",
+    "open": "满屏的实景到了下半张，收成粗纸上的拙气图腾，油墨还露着白。",
+    "points": [
+      {
+        "title": "风靠大叶子吹出来",
+        "text": "吹落叶那张，右上角印着「让风把秋天整理好。」原图的落叶细碎得混成一片，成品里几片红黄叶子画得比手还大。叶子大又多，不见风也像有股劲往半空吹。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "把密纹收进一个圆里",
+        "text": "树桩年轮那张，细纹越密，边上越得空着。原本满屏的木纹，现在收进中间的赭红圆饼，四周空出粗纸。密纹收紧了，看着不堵，偏心走势也清楚。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "色块这么平，怎么不像矢量图标？靠油墨没印实，边上留白缝。颜色收成三种，加上粗糙边缘和套印误差。就是让色块稍微错位，露出底纸。",
+    "trick_prompt": "米白粗纸底，主体简化为剪纸色块图腾，带粗糙边缘、不均油墨和轻微套印误差；用一个主色、一个辅助色、一个点睛色，四周留白。",
+    "when": "拍器物、纹理或单个动作的照片：咖啡杯、老相机、树桩年轮。",
     "tagline": "保留原照片，把主体剪成一枚像从某个地方带回来的纸质文化徽章。",
     "look": "照片保持原样，设计部分把主体变成一枚像剪刀剪、丝网印出来的徽章：外轮廓大胆简洁，形状圆润或有点笨拙，少量色块叠在一起，用正负形分出结构，部分可以缺掉、夸张或换成象征。颜色严格只有一个主色、一个辅助色、一个点睛色，常见柔和蓝、植物绿、暖黄、珊瑚红、米白、赭石。边缘粗糙，有纸纤维、蜡笔颗粒、油墨不匀和轻微错版。徽章很小，可以居中、偏移或稍稍转个角度；旁边一两行细小的字，像博物馆展签上的注释。",
     "traits": ["纸剪徽章", "套色误差", "一主一辅一点", "文化印记", "干净留白"],
