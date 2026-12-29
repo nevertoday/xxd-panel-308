@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 308｜Paper-Cut Badge: keeps the photo and cuts its subject into one small folk badge, like a private mark kept from a place — a bold simple outline, rounded or slightly clumsy irregular shapes, a few overlapping colour blocks and positive-negative cuts, parts allowed to be missing, exaggerated or turned into symbols. Paper-cut, screenprint, stencil, risograph and wax-crayon textures with paper fibre, rough edges, uneven ink and slight misregistration; strictly one main colour, one support colour and one accent from the photo; the badge sits small, centred, offset or slightly rotated in clean whitespace, with a few words like a museum-label note. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-308 or asks for a paper-cut folk badge, stencil-print emblem or cultural souvenir mark from a photo.",
+  "skill_description": "XXD Panel 308｜Naïve Colour Blocks · Screenprint Overprint · Folk Paper-Cuts: keeps the photo and cuts its subject into one small folk badge, like a private mark kept from a place — a bold simple outline, rounded or slightly clumsy irregular shapes, a few overlapping colour blocks and positive-negative cuts, parts allowed to be missing, exaggerated or turned into symbols. Paper-cut, screenprint, stencil, risograph and wax-crayon textures with paper fibre, rough edges, uneven ink and slight misregistration; strictly one main colour, one support colour and one accent from the photo; the badge sits small, centred, offset or slightly rotated in clean whitespace, with a few words like a museum-label note. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-308 or asks for a paper-cut folk badge, stencil-print emblem or cultural souvenir mark from a photo.",
   "short_description": "稚拙色块画·丝网套印·民艺窗花：把照片主体剪成一枚一主一辅一点色、边缘粗糙、可轻微旋转的文化徽章",
   "zh-CN": {
     "name": "稚拙色块画·丝网套印·民艺窗花",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Paper-Cut Badge",
+    "name": "Naïve Colour Blocks · Screenprint Overprint · Folk Paper-Cuts",
+    "old_name": "Paper-Cut Badge",
+    "open": "The lower half turns a full scene into a naïve-looking totem on coarse paper, with white gaps showing through the ink.",
+    "points": [
+      {
+        "title": "Big leaves carry the wind",
+        "text": "In the leaf-blowing image, the upper-right corner of the finished image reads “让风把秋天整理好” (let the wind put autumn in order). In the original photo, the fallen leaves are so fine they blur together; in the finished image, a few red and yellow leaves are drawn larger than the person's hand. With so many big leaves, you can feel a gust lifting them into the air, even though no wind is drawn.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "Gather dense rings into a circle",
+        "text": "In the tree-ring image, the denser the fine lines, the more space the circle needs around its edge. The wood grain that once filled the frame is now gathered into a rust-red disc in the centre, with coarse paper left bare all around it. The tightly packed rings don't feel crowded, and their off-centre sweep stays clear.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "How do you keep such flat colour blocks from looking like vector icons? Let the ink print unevenly, leaving white slivers along the edges. Keep the palette to three colours, then add rough edges and slight misregistration. Shift the colour blocks just a little so the paper shows through.",
+    "trick_prompt": "An off-white coarse paper background; simplify the subject into a totem made of cut-paper colour blocks, with rough edges, uneven ink coverage and slight screenprint misregistration; use one main colour, one supporting colour and one accent colour, with open space all around.",
+    "when": "For photos of objects, textures or a single action: a coffee cup, a vintage camera or the rings of a tree stump.",
     "tagline": "Keeps your photo and cuts the subject into one paper badge that feels brought home from a particular place.",
     "look": "The photo stays as it is. The design turns the subject into a badge that looks cut with scissors and screenprinted: a bold, simple outline, rounded or slightly clumsy shapes, a few overlapping colour blocks and positive-negative cuts for structure, with parts allowed to go missing, grow or become symbols. The palette is strictly one main colour, one support colour and one accent, often soft blue, plant green, warm yellow, coral, off-white or ochre. Edges are rough, with paper fibre, crayon grain, uneven ink and slight misregistration. The badge is small and may be centred, offset or slightly rotated, with one or two lines of tiny text like the note on a museum label.",
     "traits": ["Paper-cut badge", "Misregistered colour", "One main, one support, one accent", "Cultural mark", "Clean whitespace"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "切り紙バッジ",
-    "tagline": "写真はそのままに、主役をどこかの土地から持ち帰ったような紙の文化バッジに切り出します。",
+    "name": "素朴な色面・シルクスクリーンの重ね刷り・民芸の窓飾り",
+    "old_name": "切り紙バッジ",
+    "open": "画面いっぱいの実景が、下半分ではざらついた紙に刷られた素朴な図柄にまとまり、インクのかすれから白がのぞきます。",
+    "points": [
+      {
+        "title": "大きな葉が風を描く",
+        "text": "落ち葉を吹き飛ばす絵では、右上に「让风把秋天整理好。」（風に秋を整えてもらおう）とあります。元の写真では細かな落ち葉がひと続きに見えますが、絵では赤や黄色の葉が手より大きく描かれています。葉が大きく、数も多いので、風が見えなくても、葉が空へ舞い上がる勢いが伝わります。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "細かな木目を円に収める",
+        "text": "切り株の年輪の絵では、細かな線が密に集まる木目は、周りに余白を取るとすっきり見えます。画面いっぱいに広がっていた木目は、中央の赤茶色の円盤に収まり、周りにはざらついた紙の余白が残っています。密な線が詰まって見えず、中心からずれる流れもはっきりします。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "色面が平らでも、ベクターのアイコンのように見えないのはなぜでしょう。インクをかすれさせて、縁に白いすき間を残すからです。メインの色、補助色、差し色の3色に絞り、ざらついた縁と重ね刷りのずれを加えます。色面を少しずらして、下の紙を見せます。",
+    "trick_prompt": "生成り色の粗い紙を背景に、主役を切り紙風の色面でできたトーテムに簡略化する。ざらついた縁、インクのかすれ、わずかな重ね刷りのずれを加える。メインの色1色、補助色1色、差し色1色を使い、周囲に余白を残す。",
+    "when": "器物、質感、ひとつの動作を写した写真に。コーヒーカップ、古いカメラ、切り株の年輪など。",
+    "tagline": "元の写真を残し、主役をどこかの土地から持ち帰ったような紙製の文化バッジに切り取ります。",
     "look": "写真はそのまま残し、デザイン側は主役をはさみで切り、シルクスクリーンで刷ったようなバッジにします。外形は大胆でシンプル、形は丸みがあるか少し不器用で、少しの色面を重ね、図と地の切り抜きで構造を見せます。一部が欠けたり、誇張されたり、記号に置き換わったりしてもかまいません。色は厳密にメイン一色、サブ一色、差し色一色で、柔らかな青、植物の緑、暖かい黄、コーラル、生成り、黄土などがよく使われます。縁は粗く、紙の繊維、クレヨンの粒子、インクのむら、わずかな版ずれがあります。バッジは小さく、中央でも端でも、少し傾けてもよく、横に博物館の解説札のような小さな文字が一、二行添えられます。",
-    "traits": ["切り紙バッジ", "版ずれの色", "メイン・サブ・差し色", "文化の印", "すっきりした余白"],
+    "traits": ["切り紙のバッジ", "版ズレ", "メイン・補助・差し色の3色", "文化のしるし", "すっきりした余白"],
     "good": [
       "その土地を象徴する建物や物：時計台、漁船、古い灯台、寺の屋根",
       "旅先で出会った象徴的な動植物：鳩、ラクダ、サボテン、イチョウ",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "종이 컷 배지",
-    "tagline": "원래 사진은 그대로 두고, 주인공을 어느 곳에서 가져온 듯한 종이 문화 배지로 오려 냅니다.",
+    "name": "서툰 색면화 · 실크스크린 오버프린트 · 민예풍 창문 장식",
+    "old_name": "종이 컷 배지",
+    "open": "화면 가득한 실제 풍경은 아래쪽에서 거친 종이 위의 투박한 토템으로 압축돼요. 잉크 사이로 종이의 흰 틈도 드러나요.",
+    "points": [
+      {
+        "title": "큰 잎이 바람을 그려요",
+        "text": "낙엽을 날리는 그림 오른쪽 위에는 '让风把秋天整理好。'(가을 정리는 바람에 맡기자)라는 문구가 있어요. 원본 사진에서는 낙엽이 잘게 흩어져 한데 섞여 있지만, 그림에서는 빨강과 노랑 잎 몇 장이 손보다 크게 그려졌어요. 잎이 큼직하고 여러 장이라 바람이 보이지 않아도 위로 불어 올리는 기운이 느껴져요.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "촘촘한 결을 담은 원",
+        "text": "나이테가 보이는 나무 그루터기 그림에서는 결이 촘촘할수록 가장자리를 비워야 해요. 화면 가득하던 나뭇결은 이제 가운데의 적갈색 원반 안에 담기고, 둘레에는 거친 종이가 드러나요. 촘촘한 무늬가 한데 모여도 답답하지 않고, 중심에서 비껴난 흐름도 또렷해요.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "색면이 이렇게 평평한데 왜 벡터 아이콘처럼 보이지 않을까요? 잉크가 덜 찍혀 가장자리에 종이색 틈이 남기 때문이에요. 색은 세 가지로 줄이고, 거친 가장자리와 실크스크린 오버프린트의 어긋남을 더해요. 색면을 살짝 어긋나게 해 밑종이가 드러나게 하는 거예요.",
+    "trick_prompt": "미색의 거친 종이 바탕, 주인공을 종이 오리기 색면 토템으로 단순화, 거친 가장자리와 고르지 않은 잉크, 가벼운 실크스크린 오버프린트 어긋남; 주조색 하나, 보조색 하나, 포인트 색 하나, 사방 여백",
+    "when": "물건이나 질감, 단일 동작이 담긴 사진에 써요. 커피잔, 오래된 카메라, 나이테가 보이는 나무 그루터기 같은 사진이요.",
+    "tagline": "원본 사진은 살리고, 주인공을 어딘가에서 가져온 듯한 종이 문화 배지 하나로 오려내요.",
     "look": "사진은 그대로 두고, 디자인 쪽은 주인공을 가위로 오리고 실크스크린으로 찍은 듯한 배지로 만듭니다. 외곽선은 대담하고 단순하며, 모양은 둥글거나 조금 서툴고, 색면 몇 개를 겹쳐 양형과 음형으로 구조를 드러냅니다. 일부는 빠지거나 과장되거나 상징으로 바뀌어도 됩니다. 색은 엄격하게 주색 하나, 보조색 하나, 포인트 하나이며 부드러운 파랑, 식물 초록, 따뜻한 노랑, 코랄, 미색, 황토가 자주 쓰입니다. 가장자리는 거칠고 종이 섬유, 크레용 입자, 고르지 않은 잉크, 살짝 어긋난 판이 보입니다. 배지는 작게 가운데나 한쪽에 두거나 살짝 기울이며, 옆에 박물관 설명표 같은 작은 글자 한두 줄이 붙습니다.",
-    "traits": ["종이 컷 배지", "어긋난 색판", "주색·보조색·포인트", "문화의 흔적", "깔끔한 여백"],
+    "traits": ["종이 오려 만든 배지", "인쇄 어긋남", "주조색 하나, 보조색 하나, 포인트 색 하나", "문화적 흔적", "깔끔한 여백"],
     "good": [
       "한 장소를 대표하는 건물이나 물건: 시계탑, 고깃배, 오래된 등대, 사찰 지붕",
       "여행에서 만난 상징적인 동식물: 비둘기, 낙타, 선인장, 은행나무",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "شارة الورق المقصوص",
-    "tagline": "يحتفظ بصورتك ويقصّ عنصرها في شارة ورقية ثقافية كأنها تذكار من مكان بعينه.",
+    "name": "كتل لونية طفولية · طباعة حريرية متراكبة · زخارف نوافذ شعبية",
+    "old_name": "شارة الورق المقصوص",
+    "open": "يمتلئ النصف العلوي بمشهد حقيقي، ثم يتحوّل في النصف السفلي إلى طوطم بملامح طفولية بسيطة على ورق خشن، مع حبر يكشف عن بياض الورق.",
+    "points": [
+      {
+        "title": "أوراق كبيرة تدفعها الريح",
+        "text": "في صورة نفخ الأوراق، تظهر في الزاوية العليا اليمنى عبارة «让风把秋天整理好。» (دع الريح ترتّب الخريف). في الصورة الأصلية، تتداخل الأوراق المتساقطة الصغيرة حتى تكاد تشكّل كتلة واحدة، أما في الرسم النهائي فهناك بضع أوراق حمراء وصفراء مرسومة بحجم أكبر من اليد. كبر الأوراق وكثرتها يوحيان بدفعة قوية تصعد في الهواء، حتى من دون ظهور الريح.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "نقوش كثيفة داخل دائرة",
+        "text": "في صورة حلقات جذع الشجرة، كلما ازدادت الخطوط كثافةً، احتاجت الحواف إلى مساحة فارغة أكبر. كانت عروق الخشب تملأ المشهد كله، ثم انحصرت في دائرة بلون أحمر مغرّي في الوسط، تاركةً الورق الخشن مكشوفاً حولها. وحين تتركز الخطوط الكثيفة في مساحة أصغر، لا يبدو المشهد مزدحماً، كما يظهر بوضوح مسارها المائل عن المركز.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "كيف لا تبدو هذه الكتل المسطحة كأيقونات متجهية؟ لأن الحبر لم يغطّ الورق تماماً، فبقيت شقوق بيضاء عند الحواف. اقتصر العمل على ثلاثة ألوان، مع حواف خشنة واختلاف طفيف في محاذاة الطبعات. تكفي إزاحة الكتل اللونية قليلاً لكشف الورق من تحتها.",
+    "trick_prompt": "خلفية من ورق خشن بلون عاجي، يتحول العنصر الرئيسي إلى شكل زخرفي من كتل ورقية مقصوصة، بحواف خشنة وحبر غير متساوٍ واختلاف طفيف في محاذاة الطبعات؛ استخدم لوناً أساسياً واحداً، ولوناً مساعداً واحداً، ولوناً واحداً للتأكيد، واترك مساحة فارغة حول الشكل.",
+    "when": "للصور التي تلتقط غرضاً أو ملمساً أو حركة واحدة: فنجان قهوة، كاميرا قديمة، أو حلقات جذع شجرة مقطوع.",
+    "tagline": "يحافظ على الصورة الأصلية، ويقصّ العنصر الرئيسي في شارة ثقافية ورقية واحدة، كأنها جُلبت من مكان ما.",
     "look": "تبقى الصورة كما هي، ويحوّل التصميم العنصر إلى شارة تبدو مقصوصة بالمقص ومطبوعة بالشاشة الحريرية: خط خارجي جريء وبسيط، وأشكال مستديرة أو خرقاء قليلاً، وبضع مساحات لونية متراكبة وقصّات بين الشكل والفراغ تُظهر البنية، ويجوز أن تغيب أجزاء أو تُضخَّم أو تتحول إلى رموز. الألوان محصورة بدقة في لون رئيسي ولون مساند ولمسة بارزة، وغالباً الأزرق الناعم والأخضر النباتي والأصفر الدافئ والمرجاني والأبيض المائل للصفرة والمغرة. الحواف خشنة، فيها ألياف الورق وحبيبات الشمع والحبر غير المتساوي وانزياح طفيف. الشارة صغيرة، في الوسط أو جانباً أو مائلة قليلاً، وبجانبها سطر أو سطران بخط دقيق كملاحظة على بطاقة متحف.",
-    "traits": ["شارة ورق مقصوص", "ألوان منزاحة", "رئيسي ومساند ولمسة", "أثر ثقافي", "فراغ نظيف"],
+    "traits": ["شارة ورقية مقصوصة", "انزياح الطباعة", "لون أساسي ولون مساعد ولمسة لونية واحدة", "بصمة ثقافية", "مساحة فارغة نظيفة"],
     "good": [
       "مبانٍ أو أشياء ترمز إلى مكان: برج ساعة، قارب صيد، منارة قديمة، سقف معبد",
       "حيوانات أو نباتات مميزة من رحلة: حمامة، جمل، صبّار، شجرة جنكة",

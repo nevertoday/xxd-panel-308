@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 308｜Paper-Cut Badge
+# XXD Panel 308｜Naïve Colour Blocks · Screenprint Overprint · Folk Paper-Cuts
 
 **Keeps your photo and cuts the subject into one paper badge that feels brought home from a particular place.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The lower half turns a full scene into a naïve-looking totem on coarse paper, with white gaps showing through the ink.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-01.png" alt="Big leaves carry the wind"><br><strong>Big leaves carry the wind</strong><br>In the leaf-blowing image, the upper-right corner of the finished image reads “让风把秋天整理好” (let the wind put autumn in order). In the original photo, the fallen leaves are so fine they blur together; in the finished image, a few red and yellow leaves are drawn larger than the person's hand. With so many big leaves, you can feel a gust lifting them into the air, even though no wind is drawn.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Gather dense rings into a circle"><br><strong>Gather dense rings into a circle</strong><br>In the tree-ring image, the denser the fine lines, the more space the circle needs around its edge. The wood grain that once filled the frame is now gathered into a rust-red disc in the centre, with coarse paper left bare all around it. The tightly packed rings don't feel crowded, and their off-centre sweep stays clear.</td>
+  </tr>
+</table>
+
+**Steal this trick:** How do you keep such flat colour blocks from looking like vector icons? Let the ink print unevenly, leaving white slivers along the edges. Keep the palette to three colours, then add rough edges and slight misregistration. Shift the colour blocks just a little so the paper shows through.
+
+Copy this line:
+
+> An off-white coarse paper background; simplify the subject into a totem made of cut-paper colour blocks, with rough edges, uneven ink coverage and slight screenprint misregistration; use one main colour, one supporting colour and one accent colour, with open space all around.
+
+**When to use it:** For photos of objects, textures or a single action: a coffee cup, a vintage camera or the rings of a tree stump.
+
+**Formerly:** Paper-Cut Badge<br>**Keywords:** Paper-cut badge · Misregistered colour · One main, one support, one accent · Cultural mark · Clean whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 308 prompt.
 
-- **What it looks like:** The photo stays as it is. The design turns the subject into a badge that looks cut with scissors and screenprinted: a bold, simple outline, rounded or slightly clumsy shapes, a few overlapping colour blocks and positive-negative cuts for structure, with parts allowed to go missing, grow or become symbols. The palette is strictly one main colour, one support colour and one accent, often soft blue, plant green, warm yellow, coral, off-white or ochre. Edges are rough, with paper fibre, crayon grain, uneven ink and slight misregistration. The badge is small and may be centred, offset or slightly rotated, with one or two lines of tiny text like the note on a museum label.
-- **Keywords:** Paper-cut badge · Misregistered colour · One main, one support, one accent · Cultural mark · Clean whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
